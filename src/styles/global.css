@@ -1,0 +1,51 @@
+
+
+@import "tailwindcss";
+
+
+/* Global reset */
+body {
+  @apply bg-gradient-to-br from-blue-50 to-blue-100 text-gray-800 font-sans;
+}
+
+h1, h2, h3 {
+  @apply font-bold text-gray-900;
+}
+
+.container {
+  @apply max-w-5xl mx-auto px-4;
+}
+
+/* Components */
+.card {
+  @apply bg-white rounded-xl shadow-lg p-6 transition hover:shadow-xl;
+}
+
+.btn {
+  @apply px-4 py-2 rounded-lg font-medium transition;
+}
+.btn-primary {
+  @apply bg-blue-500 text-white hover:bg-blue-600;
+}
+.btn-secondary {
+  @apply bg-gray-200 text-gray-700 hover:bg-gray-300;
+}
+
+.input {
+  @apply px-3 py-2 border border-gray-300 rounded-lg 
+         focus:outline-none focus:ring-2 focus:ring-blue-400;
+}
+
+/* Utilities */
+.loader {
+  @apply h-10 w-10 border-4 border-blue-400 border-t-transparent 
+         rounded-full animate-spin;
+}
+
+.fade-in {
+  animation: fadeIn 0.4s ease-in-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

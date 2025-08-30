@@ -1,0 +1,16 @@
+/* Tailwind directives */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for your app */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+h1 {
+  /* You can add extra styling if needed, but Tailwind classes already style it */
+}
+
+/* Any additional custom styles for Loader, WeatherCard, SearchBar, etc. can go here */
